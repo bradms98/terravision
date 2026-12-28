@@ -14,7 +14,7 @@ Sync Impact Report:
   ✅ plan-template.md - Constitution Check section aligns with principles
   ✅ spec-template.md - Requirements sections align with testability principles
   ✅ tasks-template.md - Task organization reflects independent testing principles
-  ✅ CLAUDE.md - Contains detailed guidance on Poetry, Black, pytest, and config-driven handlers
+  ✅ AGENTS.md - Contains detailed guidance on Poetry, Black, pytest, and config-driven handlers
   ✅ HANDLER_CONFIG_GUIDE.md - Comprehensive guide aligns with CO-006 through CO-013
   ✅ CONFIGURATION_DRIVEN_HANDLERS.md - Architecture documentation supports new standards
   ✅ HANDLER_ARCHITECTURE.md - Handler type breakdown aligns with decision hierarchy
